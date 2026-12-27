@@ -6,6 +6,8 @@
       <sourceFolder url="file://$MODULE_DIR$/Day 1" isTestSource="false" packagePrefix="company.com" />
       <sourceFolder url="file://$MODULE_DIR$/Day2" isTestSource="false" />
       <sourceFolder url="file://$MODULE_DIR$/Day3" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/Day4" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/Day5/Day5" isTestSource="false" />
     </content>
     <orderEntry type="inheritedJdk" />
     <orderEntry type="sourceFolder" forTests="false" />
